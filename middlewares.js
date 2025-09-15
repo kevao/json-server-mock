@@ -109,7 +109,7 @@ module.exports = function (req, res, next) {
     if (icon) req.body.icon = icon;
   }
 
-  if ((req.path.startsWith('/products') || req.path.startsWith('/categories')) && req.method === 'GET') {
+  if ((req.path.includes('/products') || req.path.includes('/categories')) && req.method === 'GET') {
     const page = parseInt(req.query.page || req.query._page, 10) || 1;
     const limit = parseInt(req.query.limit || req.query._limit, 10) || 10;
     const orderby = req.query.orderby || req.query._sort || 'id';
@@ -120,7 +120,7 @@ module.exports = function (req, res, next) {
     req.query._limit = limit;
     req.query._sort = orderby;
     req.query._order = order;
-    req.query.q = search;
+    if (search) req.query.q = search;
   }
 
   next();

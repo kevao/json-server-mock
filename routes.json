@@ -1,7 +1,10 @@
 {
+  "/api/categories/:id/products?*": "/products?$2&category=:id",
   "/api/categories/:id/products": "/products?category=:id",
   "/api/categories/:id": "/categories/:id",
+  "/api/categories?*": "/categories?$1",
   "/api/categories": "/categories",
   "/api/products/:id": "/products/:id",
+  "/api/products?*": "/products?$1",
   "/api/products": "/products"
 }

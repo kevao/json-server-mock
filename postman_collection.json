@@ -1,15 +1,15 @@
 {
   "info": {
-    "name": "json-server-mock collection",
-    "description": "Collection gerada para importar no Postman com endpoints de Categories e Products",
+    "name": "Coleção json-server (mock)",
+    "description": "Coleção gerada para importar no Postman com endpoints de Categorias e Produtos",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
     {
-      "name": "Categories",
+      "name": "Categorias",
       "item": [
         {
-          "name": "List Categories (paged)",
+          "name": "Listar categorias (paginado)",
           "request": {
             "method": "GET",
             "header": [],
@@ -38,7 +38,7 @@
           }
         },
         {
-          "name": "Create Category",
+          "name": "Criar categoria",
           "request": {
             "method": "POST",
             "header": [
@@ -66,7 +66,7 @@
           }
         },
         {
-          "name": "Update Category",
+          "name": "Atualizar categoria",
           "request": {
             "method": "PUT",
             "header": [
@@ -95,7 +95,7 @@
           }
         },
         {
-          "name": "Delete Category",
+          "name": "Remover categoria",
           "request": {
             "method": "DELETE",
             "header": [],
@@ -117,10 +117,10 @@
       ]
     },
     {
-      "name": "Products",
+      "name": "Produtos",
       "item": [
         {
-          "name": "List Products (paged + sort)",
+          "name": "Listar produtos (paginado + ordenação)",
           "request": {
             "method": "GET",
             "header": [],
@@ -157,7 +157,7 @@
           }
         },
         {
-          "name": "Filter by Category",
+          "name": "Filtrar por categoria",
           "request": {
             "method": "GET",
             "header": [],
@@ -188,7 +188,7 @@
           }
         },
         {
-          "name": "Get Product Detail",
+          "name": "Detalhe do produto",
           "request": {
             "method": "GET",
             "header": [],
@@ -208,7 +208,7 @@
           }
         },
         {
-          "name": "Create Product",
+          "name": "Criar produto",
           "request": {
             "method": "POST",
             "header": [
@@ -236,7 +236,7 @@
           }
         },
         {
-          "name": "Update Product",
+          "name": "Atualizar produto",
           "request": {
             "method": "PUT",
             "header": [
@@ -265,7 +265,7 @@
           }
         },
         {
-          "name": "Delete Product",
+          "name": "Remover produto",
           "request": {
             "method": "DELETE",
             "header": [],
