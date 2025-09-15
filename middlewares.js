@@ -12,11 +12,12 @@ module.exports = function (req, res, next) {
     }
 
     const next_id = helpers.next_id('categories');
+    const icon = (body.icon || '').trim();
 
     req.body = {
       name,
       slug: body.slug ? helpers.slugify(body.slug) : helpers.slugify(name),
-      icon: "",
+      icon: body.icon || "",
       resource: `http://localhost:3000/api/categories/${next_id}`,
       products: `http://localhost:3000/api/categories/${next_id}/products`
     };
@@ -46,10 +47,9 @@ module.exports = function (req, res, next) {
       name,
       description,
       slug: body.slug ? helpers.slugify(body.slug) : helpers.slugify(name),
-      icon: "",
       image: body.image || "",
       category,
-      created_at: body.created_at || new Date().toISOString().slice(0, 19).replace('T', ' '),
+      created_at: new Date().toISOString().slice(0, 19).replace('T', ' '),
       brand: body.brand || "",
       resource: `http://localhost:3000/api/products/${next_id}`
     };
