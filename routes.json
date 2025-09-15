@@ -1,7 +1,7 @@
 {
   "/api/categories/:id/products": "/products?category=:id",
-  "/api/categories/:id": "/categories?id=:id",
+  "/api/categories/:id": "/categories/:id",
   "/api/categories": "/categories",
-  "/api/products/:id": "/products?id=:id",
+  "/api/products/:id": "/products/:id",
   "/api/products": "/products"
 }
