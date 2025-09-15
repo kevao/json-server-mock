@@ -62,7 +62,7 @@ module.exports = function (req, res, next) {
     if (!match) return res.status(400).json({ error: 'ID do produto inválido.' });
 
     const id = parseInt(match[1], 10);
-    if (id <= 0 || helpers.verify_product(id)) return res.status(404).json({ error: 'Produto não encontrado.' });
+    if (id <= 0 || !helpers.verify_product(id)) return res.status(404).json({ error: 'Produto não encontrado.' });
 
     const name = (body.name || '').trim();
     const category = parseInt(body.category || 0, 10);
@@ -94,7 +94,7 @@ module.exports = function (req, res, next) {
     if (!match) return res.status(400).json({ error: 'ID da categoria inválido.' });
 
     const id = parseInt(match[1], 10);
-    if (id <= 0 || helpers.verify_category(id)) return res.status(404).json({ error: 'Categoria não encontrada.' });
+    if (id <= 0 || !helpers.verify_category(id)) return res.status(404).json({ error: 'Categoria não encontrada.' });
 
     const name = (body.name || '').trim();
     const slug = (body.slug || '').trim();
