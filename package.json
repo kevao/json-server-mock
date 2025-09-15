@@ -1,0 +1,15 @@
+{
+  "name": "json-server-mock",
+  "version": "1.0.0",
+  "private": true,
+  "author": {
+    "name": "Kevin Villanova",
+    "email": "kevin.villanova@academico.uncisal.edu.br"
+  },
+  "scripts": {
+    "start": "json-server --watch db.json --routes routes.json --port 3000 --middlewares ./middlewares.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
