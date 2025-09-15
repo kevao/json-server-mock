@@ -55,7 +55,7 @@ function verify_category(category_id) {
 }
 
 /**
- * Verifica se uma categoria existe
+ * Verifica se um produto existe
  * @param {*} product_id ID do produto a ser verificado
  * @returns {Boolean} Se o produto existe
  */
